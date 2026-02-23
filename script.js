@@ -10,3 +10,6 @@ function showMessageV3() {
 function showMessageV4() {
     alert("Welcome to Version 4");
 }
+function showMessageV5() {
+    alert("Welcome to Version 5");
+}
