@@ -1,0 +1,10 @@
+body {
+    background-color: lightblue;
+    text-align: center;
+    font-family: Arial;
+}
+
+button:hover {
+    background-color: black;
+    color: white;
+}
